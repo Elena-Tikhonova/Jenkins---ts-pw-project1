@@ -1,0 +1,14 @@
+// Page Object architectural pattern steps:
+ 
+// 1) Create test case definition & method stub (empty pw test)
+ 
+// 2a) Use pw codegen to have all locators defined
+// 2b) Use AI to have all locators defined
+ 
+// 3) Create page object, use locators from step 2
+// structure:
+// - fields (locators)
+// - constructor (to allocate all locator values to fields)
+// - methods (actions what you can do with the UI page)
+ 
+// 4) fill out method stub with the methods usage from the page object(s)
